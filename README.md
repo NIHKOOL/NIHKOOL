@@ -16,8 +16,7 @@
 </p>
 
 </div>
----
-# Resume https://drive.google.com/file/d/14u_GiJjEuwLi9F3_0F4uGiQ9SkLclSEk/view?usp=sharing
+
 ---
 
 ## Tech Stack
